@@ -1,0 +1,8 @@
+target/
+customers.db
+*.db-journal
+.idea/
+*.iml
+.classpath
+.project
+.settings/

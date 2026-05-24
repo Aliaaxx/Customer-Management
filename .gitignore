@@ -1,0 +1,14 @@
+# Maven build output (recreated by mvn package / mvn spring-boot:run)
+target/
+dependency-reduced-pom.xml
+
+# SQLite database (created when backend runs)
+customers.db
+*.db-journal
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
